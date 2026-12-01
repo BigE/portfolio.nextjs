@@ -1,13 +1,9 @@
 name: Build and Deploy
 
 on:
-  push:
-    branches:
-      - main
-  workflow_dispatch:
-  repository_dispatch:
+  release:
     types:
-      - contentful-publish
+      - published
 
 permissions:
   contents: read
