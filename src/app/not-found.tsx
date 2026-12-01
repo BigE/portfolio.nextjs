@@ -1,4 +1,4 @@
-import PageLayout from "./[...slug]/layout";
+import PageLayout from "./[[...slug]]/layout";
 import Hero from "@/components/client/hero";
 import Button from "@/components/client/button";
 

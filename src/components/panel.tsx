@@ -1,5 +1,3 @@
-"use server";
-
 import { TypePanel } from "@/@types/contentful";
 import styles from "@BigE/portfolio.css/scss/components/panel.module.scss";
 import Panel, { PanelExtraProps } from "./client/panel";

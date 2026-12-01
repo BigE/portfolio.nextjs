@@ -1,5 +1,3 @@
-"use server";
-
 import { TypeForm } from "@/@types/contentful";
 import Form from "./client/form";
 import { PanelExtraProps } from "./client/panel";

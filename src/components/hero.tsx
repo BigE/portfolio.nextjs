@@ -1,5 +1,3 @@
-"use server";
-
 import { TypeHero } from "@/@types/contentful";
 import styles from "@BigE/portfolio.css/scss/components/hero.module.scss";
 import renderButton from "./button";

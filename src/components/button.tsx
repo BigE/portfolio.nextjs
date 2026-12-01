@@ -1,5 +1,3 @@
-"use server";
-
 import { TypeButton } from "@/@types/contentful";
 import Button from "./client/button";
 
